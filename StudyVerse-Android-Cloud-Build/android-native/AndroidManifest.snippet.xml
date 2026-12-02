@@ -1,0 +1,5 @@
+<!-- Merge these permissions into android/app/src/main/AndroidManifest.xml after `npx cap add android` -->
+<uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />

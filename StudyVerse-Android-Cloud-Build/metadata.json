@@ -1,0 +1,6 @@
+{
+  "name": "StudyVerse — SSC Academic Productivity Platform",
+  "description": "Bangladesh-first SSC study focus, spaced repetition flashcards, learning methods, fair merit rankings, AI Study Coach, and Admin Control Centre built with Meta Astryx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
